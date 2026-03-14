@@ -1,0 +1,18 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ */
+
+package com.mycompany.aula04;
+
+public class Aula04 {
+
+    public static void main(String[] args) {
+        Caneta  c1 = new Caneta("Nic", "Amarelo", 0.4f);
+        c1.status();
+        
+        
+        Caneta c2 = new Caneta ("Bob", "Laranja", 0.6f);
+        c2.status();
+
+    }
+}
